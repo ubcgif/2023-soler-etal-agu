@@ -41,13 +41,9 @@ project:
   #   - Numerical modelling
   #   - Electrical properties
   #   - Magnetic properties
-site:
-  template: article-theme
-  actions:
+  downloads:
     - title: Poster
       url: presentation/soler-2023-agu-eposter.pdf
-      static: true
-    # - title: slides
-    #   url: presentation/SLIDES-NAME.pdf
-    #   static: true
+site:
+  template: article-theme
   # domains: []
